@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio | Bersaneti · Ruis · Meneses</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-bar"></div>
+      <span class="loader-text">Carregando...</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-symbol">◈</span> B·R·M
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="nav-links">
+        <a href="#team">Equipe</a>
+        <a href="#projects">Projetos</a>
+        <a href="#about">Sobre</a>
+        <a href="#contact">Contato</a>
+        <a href="#contact" class="btn btn-primary nav-cta">Trabalhar Conosco</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="container hero-content">
+      <p class="hero-eyebrow">Bersaneti · Ruis · Meneses</p>
+      <h1 class="hero-title">
+        <span class="title-line">Três mentes.</span>
+        <span class="title-line">Uma <em>visão.</em></span>
+        <span class="title-line">Zero <em>limites.</em></span>
+      </h1>
+      <p class="hero-subtitle">
+        Design, código e estratégia — combinamos nossas especialidades para criar produtos digitais que realmente
+        funcionam.
+      </p>
+      <div class="hero-actions">
+        <a href="#team" class="btn btn-primary">Conheça o time</a>
+        <a href="#projects" class="btn btn-outline">Ver nossos projetos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPE -->
+  <section class="section team" id="team">
+    <div class="container">
+      <div class="section-header center">
+        <p class="section-eyebrow">O Time</p>
+        <h2 class="section-title">Quem faz acontecer</h2>
+        <p class="section-desc center-desc">Cada um com sua especialidade, juntos entregamos soluções completas do
+          design ao deploy.</p>
+      </div>
+
+      <div class="team-grid">
+
+        <!-- Bersaneti -->
+        <div class="team-card" data-tilt>
+          <div class="team-avatar">
+            <img src="assets/bersaneti.png" alt="Ruis" class="avatar-img" loading="lazy" />
+            <div class="avatar-glow"></div>
+            <div class="avatar-ring"></div>
+          </div>
+          <h3 class="team-name">Bersaneti</h3>
+          <span class="team-role">UI/UX Designer</span>
+          <p class="team-bio">Especialista em interfaces que convertem. Transforma dados de pesquisa em experiências
+            visuais que retêm usuários.</p>
+          <div class="team-stack">
+            <span class="stack-tag">Figma</span>
+            <span class="stack-tag">Front-end</span>
+            <span class="stack-tag">Design System</span>
+          </div>
+        </div>
+
+        <!-- Ruis -->
+        <div class="team-card" data-tilt>
+          <div class="team-avatar">
+            <img src="assets/ruis.png" alt="Ruis" class="avatar-img" loading="lazy" />
+            <div class="avatar-glow glow-2"></div>
+            <div class="avatar-ring ring-2"></div>
+          </div>
+          <h3 class="team-name">Ruis</h3>
+          <span class="team-role">Back-end Developer</span>
+          <p class="team-bio">Arquiteta o que roda por trás. Especialista em APIs robustas, bancos de dados e lógica de
+            servidor que sustentam qualquer aplicação.</p>
+          <div class="team-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">PHP</span>
+            <span class="stack-tag">Node.js</span>
+          </div>
+        </div>
+
+        <!-- Meneses -->
+        <div class="team-card" data-tilt>
+          <div class="team-avatar">
+            <img src="assets/meneses.png" alt="Meneses" class="avatar-img" loading="lazy" />
+            <div class="avatar-glow glow-3"></div>
+            <div class="avatar-ring ring-3"></div>
+          </div>
+          <h3 class="team-name">Meneses</h3>
+          <span class="team-role">Front-end Developer</span>
+          <p class="team-bio">Código limpo e performático. Transforma designs pixel-perfect em aplicações rápidas,
+            responsivas e acessíveis.</p>
+          <div class="team-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JavaScript</span>
+            <span class="stack-tag">React</span>
+          </div>
+          <div class="team-socials">
+            <a href="https://linkedin.com/" target="_blank" rel="noopener" class="team-social" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                <path
+                  d="M19 0H5C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5zM8 19H5V8h3v11zM6.5 6.73A1.77 1.77 0 1 1 6.5 3.2a1.77 1.77 0 0 1 0 3.53zM20 19h-3v-5.6c0-1.34-.03-3.07-1.87-3.07-1.87 0-2.16 1.46-2.16 2.97V19h-3V8h2.88v1.5h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.59V19z" />
+              </svg>
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener" class="team-social" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                <path
+                  d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+              </svg>
+            </a>
+          </div>
+          <a href="https://portiflio-meneses.onrender.com" target="_blank" rel="noopener" class="btn-portfolio">
+            <span class="btn-portfolio-icon">→</span>
+            Ver portfólio individual
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Trabalhos Selecionados</p>
+        <h2 class="section-title">Projetos Recentes</h2>
+        <p class="section-desc">Uma seleção dos projetos que mais nos orgulhamos — cada um com um desafio único e uma
+          solução sob medida.</p>
+      </div>
+
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="web">Web App</button>
+        <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="ia">IA</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+
+        <article class="project-card" data-category="web" tabindex="0">
+          <div class="card-image">
+            <img src="assets/lead-flow.png" alt="Lead Flow" class="card-img" loading="lazy" />
+            <div class="card-overlay">
+              <a href="https://lead-connect-grow.base44.app/" target="_blank" rel="noopener" class="card-link-btn">Ver
+                Projeto →</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">CRM</span>
+            <h3 class="card-title">LeadFlow</h3>
+            <p class="card-desc">Plataforma de visualização de dados em tempo real para uma startup de logística.</p>
+            <div class="card-tags">
+              <span class="tag">Base44</span>
+            </div>
+            <span class="card-author">Por Meneses</span>
+          </div>
+        </article>
+
+        <article class="project-card featured" data-category="ecommerce" tabindex="0">
+          <div class="card-badge">Destaque</div>
+          <div class="card-image">
+            <img src="assets/red_bull-portifólio.png" alt="Red Bull" class="card-img" loading="lazy" />
+            <div class="card-overlay">
+              <a href="https://red-bull-portifolio-ki0rdj57v.vercel.app/" target="_blank" rel="noopener"
+                class="card-link-btn">Ver Projeto →</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">Web App</span>
+            <h3 class="card-title">Red Bull</h3>
+            <p class="card-desc">Redesign completo de loja de moda de alto padrão — conversão aumentou 37% em 60 dias.</p>
+            <div class="card-tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">Tailwind</span>
+              <span class="tag">Shopify</span>
+            </div>
+            <span class="card-author">Por Bersaneti</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="mobile" tabindex="0">
+          <div class="card-image">
+            <img src="assets/caelum-rise.png" alt="Caelum Rise" class="card-img" loading="lazy" />
+            <div class="card-overlay">
+              <a href="https://www.caelumrise.com.br/" target="_blank" rel="noopener" class="card-link-btn">Ver
+                Projeto →</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">E-Commerce</span>
+            <h3 class="card-title">Caelum Rise</h3>
+            <p class="card-desc">Design de produto para app de controle financeiro pessoal, do protótipo à entrega.</p>
+            <div class="card-tags">
+              <span class="tag">Figma</span>
+              <span class="tag">Shopify</span>
+              <span class="tag">Branding</span>
+            </div>
+            <span class="card-author">Por Bersaneti</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="website" tabindex="0">
+          <div class="card-image">
+            <img src="assets/pokedex.png" alt="Caelum Rise" class="card-img" loading="lazy" />
+            <div class="card-overlay">
+              <a href="https://pokedex-portif-lio.onrender.com" target="_blank" rel="noopener" class="card-link-btn">Ver
+                Projeto →</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">Web App</span>
+            <h3 class="card-title">Pokédex</h3>
+            <p class="card-desc">Catálogo interativo de Pokémon desenvolvido para demonstrar habilidades em front-end
+              com HTML, CSS e JavaScript puro.</p>
+            <div class="card-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <span class="card-author">Por Ruis & Bersaneti</span>
+          </div>
+        </article>
+
+        <article class="project-card featured" data-category="ia" tabindex="0">
+          <div class="card-badge">IA</div>
+          <div class="card-image">
+            <div class="card-image-placeholder curriculeIA-thumb">
+              <span class="curriculeIA-logo">Curricule<em>IA</em></span>
+              <span class="curriculeIA-sub">Gerador de Currículos com IA</span>
+            </div>
+            <div class="card-overlay">
+              <a href="https://curriculo-portif-lio.onrender.com" class="card-link-btn">Ver Projeto →</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">Web App · IA</span>
+            <h3 class="card-title">CurrículeIA</h3>
+            <p class="card-desc">Questionário inteligente que gera currículos profissionais em segundos usando IA — com
+              editor em tempo real e exportação em PDF.</p>
+            <div class="card-tags">
+              <span class="tag">HTML/CSS/JS</span>
+              <span class="tag">Claude API</span>
+              <span class="tag">IA Generativa</span>
+            </div>
+            <span class="card-author">Por Meneses</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <div class="about-logo-frame">
+          <div class="about-logo-placeholder">
+            <span class="logo-big">B·R·M</span>
+          </div>
+          <div class="about-photo-glow"></div>
+        </div>
+        <div class="about-skills">
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">UI/UX Design</span>
+              <span class="skill-percent">95%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-fill="95"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Front-end Dev</span>
+              <span class="skill-percent">92%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-fill="92"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Back-end & APIs</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-fill="85"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Product Strategy</span>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-fill="88"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <p class="section-eyebrow">Sobre nós</p>
+        <h2 class="section-title">Três especialidades. Um objetivo: resultado.</h2>
+        <p class="about-text">
+          Não somos uma agência genérica. Somos três profissionais que decidiram unir forças porque juntos entregamos o
+          que nenhum de nós faria sozinho — produtos digitais completos, do conceito ao código em produção.
+        </p>
+        <p class="about-text">
+          Bersaneti cuida da experiência e interface visual. Ruis arquiteta o back-end e as APIs. Meneses transforma
+          tudo em código front-end performático. Zero ruído, máxima eficiência.
+        </p>
+        <div class="about-highlights">
+          <div class="highlight">
+            <span class="highlight-icon">✦</span>
+            <span>Entrega com prazo e escopo combinados</span>
+          </div>
+          <div class="highlight">
+            <span class="highlight-icon">✦</span>
+            <span>Comunicação transparente do início ao fim</span>
+          </div>
+          <div class="highlight">
+            <span class="highlight-icon">✦</span>
+            <span>Foco em resultado, não só em pixel perfeito</span>
+          </div>
+          <div class="highlight">
+            <span class="highlight-icon">✦</span>
+            <span>Stack moderna e código escalável</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-symbol">◈</span> B·R·M
+      </a>
+      <p class="footer-copy">© 2026 Bersaneti · Ruis · Meneses — Feito com atenção a cada pixel.</p>
+      <a href="#hero" class="back-to-top" aria-label="Voltar ao topo">↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
